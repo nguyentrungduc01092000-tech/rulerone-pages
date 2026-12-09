@@ -4,3 +4,4 @@ Disallow: /admin
 Disallow: /api/
 Disallow: /download/
 Sitemap: https://rulerone.com/sitemap.xml
+Disallow: /wp-xem-thu/
