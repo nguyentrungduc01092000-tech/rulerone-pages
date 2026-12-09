@@ -1,5 +1,5 @@
-// Cookie banner: the reader's choice is stored in localStorage,
-// never sent to the server. This static preview loads no statistics.
+// Cookie banner: the choice is stored in localStorage, never sent to the server.
+// This static preview loads no statistics.
 (function () {
   var KEY = "cookie-consent";
   var banner = document.getElementById("cookie-banner");
